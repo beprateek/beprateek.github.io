@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prateek Sharma · Hardware product engineer</title>
+<meta name="claude:search" content="Interactive personal portfolio website for a hardware product engineer, in a dark graphite and orange game-inspired style. Visitors switch between product, hardware and analyst views, step through case studies with charts, rotate block-built voxel 3D models, browse an experience timeline, patents and skills, and play a small platformer to reveal contact details. Also called a personal site, resume website or engineering portfolio.">
+<meta name="description" content="Prateek Sharma: IIT Madras engineer who turns field data into production fixes. Hardware product development, data analysis, patents and Hyperloop.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23ff6a13'/%3E%3Crect x='3' y='3' width='6' height='6' fill='%23ffc53d'/%3E%3Crect x='9' y='9' width='4' height='4' fill='%23111214'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prateek Sharma · Hardware product engineer">
+<meta property="og:description" content="Prateek Sharma: IIT Madras engineer who turns field data into production fixes. Hardware product development, data analysis, patents and Hyperloop.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://beprateek.github.io/">
+<meta property="og:image" content="https://beprateek.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://beprateek.github.io/">
+<meta name="theme-color" content="#111214">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111214;--panel:#1b1c1f;--panel2:#222327;--line:#2d2f34;--ink:#f3f3f3;--mute:#9b9ea6;--acc:#ff6a13;--acc2:#ffc53d;--ok:#3ddc84;--bad:#ff5a5f;--blue:#4fa3ff;--px:"Press Start 2P",monospace;--mono:"JetBrains Mono",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:34px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:32px 32px;z-index:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+.mono{font-family:var(--mono)}
+.px{font-family:var(--px);letter-spacing:0;line-height:1.6}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(17,18,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}
+.logo .blk{width:26px;height:26px;background:var(--acc);box-shadow:inset -4px -4px 0 #c24c06,inset 4px 4px 0 #ff9a5a;image-rendering:pixelated}
+.links{display:flex;gap:24px;font-size:14px;color:var(--mute)}
+.links a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.links a.on,.links a:hover{color:var(--ink);border-color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:4px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;border:0;font-family:inherit}
+.btn.pri{background:var(--acc);color:#140800;box-shadow:0 4px 0 #a63f05}
+.btn.pri:active{transform:translateY(3px);box-shadow:0 1px 0 #a63f05}
+.btn.sec{background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 0 #0a0a0b}
+.navr{display:flex;gap:10px;align-items:center}
+.gm{font-size:12px;color:var(--mute);display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none}
+.sw{width:34px;height:18px;background:var(--line);border-radius:2px;position:relative}
+.sw:after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;background:var(--mute);transition:.2s}
+.gm.on .sw{background:#5a2a0d}.gm.on .sw:after{left:18px;background:var(--acc)}
+/* sections */
+section{padding:96px 0 8px}
+.lvl{font-family:var(--px);font-size:11px;color:var(--acc);display:flex;align-items:center;gap:12px}
+.lvl:after{content:"";flex:1;height:4px;background:repeating-linear-gradient(90deg,var(--line) 0 8px,transparent 8px 12px);max-width:220px}
+h1{font-size:clamp(38px,5.2vw,64px);line-height:1.04;letter-spacing:-2px;font-weight:800;margin-top:16px}
+h1 em{font-style:normal;color:var(--acc)}
+.hero h1{font-size:clamp(44px,6.8vw,96px);letter-spacing:-3px}
+h2{font-size:clamp(28px,3.2vw,40px);letter-spacing:-1px;line-height:1.15;margin-top:12px;font-weight:800}
+.lead{font-size:18px;color:var(--mute);max-width:620px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:56px}
+.lens{margin-top:26px}
+.lens .t{font-size:11px;font-family:var(--px);color:var(--mute)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pill{padding:9px 14px;border:1px solid var(--line);border-radius:4px;font-size:13px;color:var(--mute);background:var(--panel);cursor:pointer;font-weight:600;font-family:inherit}
+.pill:hover{color:var(--ink)}
+.pill.on{background:var(--acc);border-color:var(--acc);color:#140800}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.kpi{padding:16px;transition:transform .15s}
+.kpi b{display:block;font-family:var(--mono);font-size:28px;color:var(--acc);font-weight:700;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mute);display:block;margin-top:6px;line-height:1.4}
+@keyframes crumble{0%{transform:translate(0,0)}33%{transform:translate(-2px,2px)}66%{transform:translate(2px,4px)}100%{transform:translate(0,0)}}
+.stage{position:relative;height:520px;border-radius:6px;overflow:hidden;background:radial-gradient(circle at 50% 42%,#2a2b30,#141518 70%);border:1px solid var(--line)}
+.stage canvas{display:block;width:100%;height:100%}
+.st-hint{position:absolute;left:14px;top:12px;font-family:var(--px);font-size:9px;color:var(--mute);z-index:2}
+.st-tag{position:absolute;right:12px;top:10px;font-size:11px;background:rgba(0,0,0,.5);border:1px solid var(--line);padding:5px 9px;border-radius:4px;color:var(--mute);z-index:2}
+.st-bar{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;z-index:2;padding:0 10px}
+.st-ex{position:absolute;right:12px;bottom:62px;background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:12px;font-weight:700;color:var(--mute);z-index:2}
+.st-ex input{accent-color:var(--acc);vertical-align:middle;width:120px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lbl{font-family:inherit;text-align:left;display:block;background:#0d0d0f;border:2px solid var(--acc);padding:6px 9px;font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap;color:var(--ink);box-shadow:3px 3px 0 #000;pointer-events:auto}
+.lbl .tt{display:none;font-weight:400;color:var(--mute);margin-top:5px;white-space:normal;width:230px;line-height:1.45}
+.lbl.open .tt{display:block}
+.lbl:before{content:"!";display:inline-block;background:var(--acc2);color:#000;font-family:var(--px);font-size:8px;padding:2px 4px;margin-right:6px;vertical-align:1px}
+/* cases */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.case{display:none;margin-top:18px}
+.case.on{display:block;animation:pop .25s steps(4)}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chead{padding:24px 26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.chead h3{font-size:24px;letter-spacing:-.5px}
+.org{font-family:var(--mono);font-size:12px;color:var(--acc2)}
+.role{font-size:14px;color:var(--mute);margin-top:6px;max-width:760px}
+.role b{color:var(--ink)}
+.steps{display:flex;gap:6px;padding:0 26px;flex-wrap:wrap}
+.step{font-size:12px;padding:7px 12px;border:1px solid var(--line);background:var(--panel2);color:var(--mute);cursor:pointer;border-radius:3px;font-weight:700;font-family:inherit}
+.step.on{background:var(--acc2);color:#000;border-color:var(--acc2)}
+.sbody{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;padding:22px 26px 26px;min-height:300px}
+.sbody ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.sbody li{padding-left:22px;position:relative;font-size:15px;color:#d6d8dd}
+.sbody li:before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;background:var(--acc)}
+.viz{background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;justify-content:center}
+.viz .cap{font-size:11px;color:var(--mute);margin-top:10px}
+.bar{height:22px;background:#2b2d33;position:relative;margin-top:6px}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc);width:0;transition:width 1.1s steps(18)}
+.brow{display:flex;justify-content:space-between;font-size:13px;margin-top:12px}
+.brow b{font-family:var(--mono)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:11px;padding:4px 8px;border-radius:3px;background:#2a1d14;color:var(--acc);font-weight:700;cursor:pointer;border:1px solid transparent}
+.chip.hl{border-color:var(--acc2);color:var(--acc2)}
+.proj{font-size:11px;color:var(--mute);font-style:italic}
+/* section header + about + experience */
+.shead{margin-bottom:28px}
+.shead .lead{margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1.25fr;gap:22px}
+.facts{list-style:none;margin-top:18px}
+.facts li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:14px}
+.facts li span{font-family:var(--mono);font-size:11px;color:var(--mute);padding-top:2px;text-transform:uppercase}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pillar{padding:20px}
+.pillar .ic{width:40px;height:40px;display:grid;place-items:center;font-family:var(--px);font-size:13px;color:#140800;background:var(--acc);box-shadow:inset -4px -4px 0 #a63f05,inset 4px 4px 0 #ff9a5a;margin-bottom:14px}
+.pillar h3{font-size:16px}.pillar p{font-size:14px;color:var(--mute);margin-top:6px}
+.pillar p b{color:var(--ink);font-weight:600}
+.cstats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cstats div{padding:16px 26px;border-right:1px solid var(--line)}
+.cstats div:last-child{border-right:0}
+.cstats b{display:block;font-family:var(--mono);font-size:22px;color:var(--acc)}
+.cstats span{font-size:12px;color:var(--mute)}
+.xgroup{font-family:var(--px);font-size:10px;color:var(--acc2);margin:28px 0 14px}
+.xgroup:first-child{margin-top:0}
+.xrow{display:grid;grid-template-columns:170px 1fr;gap:28px;position:relative;padding-bottom:14px}
+.xrow:before{content:"";position:absolute;left:150px;top:24px;bottom:-14px;width:4px;background:repeating-linear-gradient(#2d2f34 0 6px,transparent 6px 10px)}
+.xrow.last:before{display:none}
+.xrow .when{font-family:var(--mono);font-size:12px;color:var(--mute);padding-top:20px;position:relative}
+.xrow .when:after{content:"";position:absolute;left:144px;top:20px;width:16px;height:16px;background:#3a3c42;box-shadow:inset -3px -3px 0 rgba(0,0,0,.35)}
+.xrow.cur .when:after{background:var(--acc)}
+.xcard{padding:20px 22px}
+.xcard .org{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.xcard h3{font-size:18px;margin-top:4px}
+.xcard ul{list-style:none;margin-top:10px}
+.xcard li{padding:4px 0 4px 18px;position:relative;font-size:14px;color:#d6d8dd}
+.xcard li:before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;background:var(--acc)}
+.xcard .more{font-size:13px;color:var(--acc);font-weight:700;margin-top:10px;cursor:pointer;background:none;border:0;font-family:inherit;padding:0}
+.awards{margin-top:12px}
+.awards .tbl th{width:90px}
+.awards .tbl td:last-child{color:var(--mute);font-family:var(--mono);font-size:12px;width:60px;text-align:right}
+/* journey */
+.tl{position:relative;margin-top:36px;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:44px;height:6px;background:repeating-linear-gradient(90deg,#3a3c42 0 10px,#2d2f34 10px 20px)}
+.yr{position:relative;cursor:pointer;padding-top:0;background:none;border:0;color:inherit;text-align:left;font-family:inherit}
+.yr .y{font-family:var(--px);font-size:10px;color:var(--mute)}
+.yr .blk{width:22px;height:22px;background:#3a3c42;margin:14px 0 12px;box-shadow:inset -3px -3px 0 rgba(0,0,0,.35);position:relative;z-index:1;transition:transform .15s}
+.yr.on .blk{background:var(--acc);transform:translateY(-6px)}
+.yr:hover .blk{transform:translateY(-6px)}
+.yr .n{font-size:13px;font-weight:700}
+.yr .s{font-size:12px;color:var(--mute)}
+.chap{margin-top:22px;padding:26px;display:grid;grid-template-columns:1fr 280px;gap:26px}
+.chap ul{list-style:none;margin-top:12px}
+.chap li{padding:6px 0 6px 20px;position:relative;color:#d6d8dd;font-size:15px}
+.chap li:before{content:"▸";position:absolute;left:0;color:var(--acc)}
+.chap .side{background:var(--panel2);border:1px solid var(--line);padding:16px;border-radius:4px;font-size:13px;color:var(--mute)}
+.chap .side b{display:block;font-family:var(--mono);font-size:26px;color:var(--acc2)}
+/* patents */
+.pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}
+.pat{padding:16px;display:flex;flex-direction:column;gap:8px}
+.pat .st{font-family:var(--px);font-size:9px}
+.pat .st.g{color:var(--ok)}.pat .st.f{color:var(--mute)}
+.pat h3{font-size:14px;line-height:1.35}
+.pat .num{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.pat img{width:100%;height:120px;object-fit:cover;object-position:top;border:1px solid var(--line);cursor:zoom-in;image-rendering:auto}
+.research{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.research .card{padding:20px}
+.research h3{font-size:16px}
+.research p{font-size:14px;color:var(--mute);margin-top:6px}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.sk .card{padding:18px}
+.sk h3{font-family:var(--px);font-size:10px;color:var(--acc2);margin-bottom:12px}
+.sk .tagrow{margin-top:0}
+.sk .chip{font-size:12px;background:var(--panel2);color:#d6d8dd}
+.sk .chip.lensed{background:#2a1d14;color:var(--acc)}
+.tbl{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.tbl th{font-weight:400;text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+.tbl td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--mute);font-family:var(--mono);font-size:12px;width:70px}
+/* contact + game */
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:26px;align-items:start;margin-top:26px}
+.cbox{padding:26px}
+.cbox a.big{display:block;font-size:20px;font-weight:800;margin-top:14px;text-decoration:none;word-break:break-all}
+.cbox a.big:hover{color:var(--acc)}
+#game{width:100%;aspect-ratio:3/1;display:block;background:#0b0b0d;image-rendering:pixelated;border:2px solid var(--line);border-radius:4px}
+.gctl{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:12px;color:var(--mute);gap:10px;flex-wrap:wrap}
+.touch{display:none;gap:8px}
+.touch button{width:54px;height:44px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--px);font-size:12px;border-radius:4px}
+footer{padding:40px 0 30px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:60px}
+/* scroll runner */
+#runner{position:fixed;left:0;right:0;bottom:0;height:34px;z-index:60;background:#0b0b0d;border-top:2px solid var(--line);overflow:hidden}
+#runner .ground{position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(90deg,#3a3c42 0 16px,#2f3136 16px 32px)}
+#runner .gap{position:absolute;bottom:0;height:12px;width:28px;background:#0b0b0d}
+#runner .gap:after{content:"";position:absolute;left:4px;right:4px;bottom:0;height:8px;background:linear-gradient(135deg,transparent 50%,var(--bad) 50%) 0 0/8px 8px,linear-gradient(225deg,transparent 50%,var(--bad) 50%) 0 0/8px 8px}
+#runner .flag{position:absolute;bottom:12px;font-family:var(--px);font-size:7px;color:var(--mute)}
+#hero-dude{position:absolute;bottom:12px;width:16px;height:20px;transition:left .12s linear}
+#hero-dude i{position:absolute;inset:0;background:
+ linear-gradient(var(--acc2),var(--acc2)) 2px 0/12px 4px no-repeat,
+ linear-gradient(#f1c7a0,#f1c7a0) 4px 4px/8px 5px no-repeat,
+ linear-gradient(var(--acc),var(--acc)) 2px 9px/12px 7px no-repeat,
+ linear-gradient(#2d2f34,#2d2f34) 3px 16px/4px 4px no-repeat,
+ linear-gradient(#2d2f34,#2d2f34) 9px 16px/4px 4px no-repeat}
+#hero-dude.jump{animation:jump .45s ease-out}
+@keyframes jump{50%{transform:translateY(-18px)}}
+#runner .pct{position:absolute;right:12px;top:4px;font-family:var(--px);font-size:8px;color:var(--mute)}
+body:not(.game) #runner{display:none}
+body:not(.game){padding-bottom:0}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out}
+#lb img{max-width:90vw;max-height:90vh;border:2px solid var(--line)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== micro-interactions ===== */
+/* 1 toggle squash */
+.gm.sq .sw:after{animation:squash .32s ease-out}
+@keyframes squash{0%{transform:scale(1)}35%{transform:scaleX(1.7) scaleY(.6)}70%{transform:scaleX(.85) scaleY(1.15)}100%{transform:scale(1)}}
+.sw:after{transition:left .22s cubic-bezier(.5,1.6,.4,1),background .2s}
+/* 4 pill glide */
+.gl{isolation:isolate}.gl:not(.st-bar){position:relative}
+.gl>.glide{position:absolute;z-index:-1;border-radius:4px;background:var(--acc);transition:left .32s cubic-bezier(.4,1.4,.5,1),top .32s cubic-bezier(.4,1.4,.5,1),width .32s cubic-bezier(.4,1.4,.5,1),height .32s;pointer-events:none}
+.gl.y>.glide{background:var(--acc2);border-radius:3px}
+.gl>.pill.on,.gl>.step.on{background:transparent;border-color:transparent}
+/* 3 magnetic */
+.mag{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+/* 5 skeleton */
+.skel{position:absolute;inset:0;display:grid;place-items:center;z-index:3;background:radial-gradient(circle at 50% 42%,#2a2b30,#141518 70%);transition:opacity .5s}
+.skel.off{opacity:0;pointer-events:none}
+.skel .g{display:grid;grid-template-columns:repeat(6,22px);gap:4px}
+.skel .g i{width:22px;height:22px;background:#2d2f34;animation:sk 1.2s infinite ease-in-out}
+@keyframes sk{0%,100%{background:#2d2f34}50%{background:#45474e}}
+.skel p{font-family:var(--px);font-size:9px;color:var(--mute);margin-top:16px;text-align:center}
+/* 7 origin-aware menu */
+.mbtn{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;font-size:18px;cursor:pointer}
+#mmenu{position:fixed;z-index:80;top:70px;right:12px;width:min(300px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.5);transform:scale(.2);opacity:0;pointer-events:none;transition:transform .28s cubic-bezier(.3,1.4,.5,1),opacity .2s}
+#mmenu.open{transform:scale(1);opacity:1;pointer-events:auto}
+#mmenu a{display:block;padding:13px 14px;text-decoration:none;border-radius:4px;font-weight:600}
+#mmenu a:hover{background:var(--panel2);color:var(--acc)}
+/* 8 search expand */
+.sx{display:flex;align-items:center;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:4px;height:44px;width:190px;overflow:hidden;transition:width .35s cubic-bezier(.4,1.3,.5,1);margin-top:18px}
+.sx.open{width:min(340px,100%)}
+.sx button{flex:none;width:42px;height:42px;background:none;border:0;color:var(--ink);cursor:pointer;font-size:16px}
+.sx input{flex:1;background:none;border:0;color:var(--ink);font:16px Inter,sans-serif;outline:none;padding-right:10px}
+.sk .chip.dim{opacity:.25}
+.sk .chip.hit{border-color:var(--acc2);color:var(--acc2)}
+/* 9 velocity tilt */
+.tilt{transition:transform .5s cubic-bezier(.2,.9,.3,1);will-change:transform}
+/* 2 hold to confirm */
+.hold{position:relative;overflow:hidden;margin-top:12px;user-select:none;-webkit-user-select:none;touch-action:none}
+.hold .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:rgba(255,106,19,.35);pointer-events:none}
+.hold.go .fill{width:100%;transition:width .9s linear}
+.hold.done{border-color:var(--ok);color:var(--ok)}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+@media (max-width:900px){.mbtn{display:inline-grid;place-items:center}.navr .btn.sec{display:none}}
+@media (prefers-reduced-motion:reduce){.mag,.tilt{transform:none!important}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media (max-width:900px){
+ .links{display:none}.hero{grid-template-columns:1fr}.stage{height:400px}
+ .sbody,.chap,.contact,.research,.sk,.about,.pillars{grid-template-columns:1fr}.cstats{grid-template-columns:1fr}.cstats div{border-right:0;border-bottom:1px solid var(--line)}
+ .xrow{grid-template-columns:1fr;gap:6px}.xrow:before,.xrow .when:after{display:none}.xrow .when{padding-top:0}
+ .pgrid{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr}
+ .tl{grid-template-columns:repeat(4,1fr);row-gap:18px}.tl:before{display:none}
+ .touch{display:flex}.gm span.txt{display:none}.st-hint{display:none}.st-ex{bottom:108px;right:10px}.st-tag{left:10px;right:auto}
+}
+@media print{header,#runner,.stage,#game,.gctl,.st-bar{display:none!important}body{background:#fff;color:#000}.case{display:block!important}.card{border-color:#ccc;background:#fff}}
+
+/* hero showcase (desktop) */
+@media (min-width:901px){
+.hero{grid-template-columns:1.05fr 1fr;gap:28px}
+#heroStage{height:560px;background:none;border:0;border-radius:0;overflow:visible;margin-right:-28px}
+#heroStage canvas{-webkit-mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 64%,transparent 100%);mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 64%,transparent 100%)}
+#heroStage:before{content:"";position:absolute;left:10%;right:10%;top:16%;bottom:16%;background:radial-gradient(closest-side,rgba(255,106,19,.16),transparent 75%);pointer-events:none}
+#heroStage .st-bar,#heroStage .st-ex{display:none!important}
+#heroStage .st-hint{top:auto;bottom:16px;left:50%;transform:translateX(-50%);white-space:nowrap;text-decoration:none}
+#heroStage .st-hint:hover{color:var(--acc)}
+#heroStage .st-tag{top:14px;right:14px}
+#heroStage .skel{background:none}
+#heroStage .lbl{opacity:0;transition:opacity .6s}
+#heroStage.built .lbl{opacity:1}
+}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body class="game">
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><span class="blk"></span>Prateek Sharma</a>
+ <nav class="links" id="links"><a href="#about">About</a><a href="#cases">Case studies</a><a href="#workshop">3D models</a><a href="#experience">Experience</a><a href="#patents">Patents</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+ <div class="navr"><div class="gm on" id="gm" title="Turn the game-style extras on or off"><span class="txt">Game mode</span><span class="sw"></span></div>
+ <a class="btn sec" href="https://www.linkedin.com/in/prateek-sharma-16-psrcs" target="_blank" rel="noopener">LinkedIn ↗</a><button class="mbtn" id="mbtn" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<main id="top">
+<!-- HERO -->
+<div class="wrap"><div class="hero">
+ <div class="reveal">
+  <div class="lvl">LEVEL 01 · START</div>
+  <div class="mono" style="font-size:12px;color:var(--mute);margin-top:14px">SENIOR CATEGORY MANAGER, HARDWARE PRODUCT · URBAN COMPANY · BANGALORE</div>
+  <h1>I get it <em>done.</em></h1>
+  <p class="lead" id="summary"></p>
+  <div class="lens"><div class="t">VIEW MY WORK AS</div>
+   <div class="pills" id="lens"><button class="pill" data-l="product">Product / APM</button><button class="pill on" data-l="hardware">Hardware / NPD</button><button class="pill" data-l="analyst">Analyst</button></div></div>
+  <div class="kpis" id="kpis"></div>
+  <div style="display:flex;gap:10px;margin-top:26px;flex-wrap:wrap"><a class="btn pri mag" href="#cases">See the case studies</a><a class="btn sec" href="#contact">Get in touch</a></div>
+ </div>
+ <div class="stage reveal" id="heroStage">
+  <p class="sr">3D concept model of the booster kit fitted between a home tap and a water purifier. Water runs from the tap through the kit inlet, inlet mesh, booster pump and non-return valve to the purifier. The control board sits inside the kit box.</p>
+  <a class="st-hint" href="#workshop">DRAG TO ROTATE · SEE ALL 3D MODELS</a><div class="skel"><div><div class="g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>BUILDING 3D MODEL…</p></div></div><div class="st-tag">Concept model · not the production design</div>
+  <div class="st-ex" id="heroEx">Explode <input type="range" min="0" max="1" step="0.01" value="0" aria-label="Explode view"></div>
+  <div class="st-bar"><button class="pill on" data-m="kit">Booster kit</button><button class="pill" data-m="loop">Hyperloop gate</button><button class="pill" id="flowBtn">Water flow: on</button></div>
+ </div>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+ <div class="shead"><div class="lvl">LEVEL 02 · ABOUT</div><h2>Engineer first, product owner by habit</h2>
+ <p class="lead">I like problems where the obvious fix is wrong. I start with the field data, find what is really failing, then carry the fix through design, suppliers, validation and a production pilot.</p></div>
+ <div class="about">
+  <div class="card" style="padding:24px">
+   <div class="org">QUICK FACTS</div>
+   <ul class="facts">
+    <li><span>Now</span><div>Senior Category Manager, Native RO hardware, Urban Company (Jul – Dec 2026)</div></li>
+    <li><span>Also</span><div>Part-time AI model evaluator, DataAnnotation (May 2026 – now)</div></li>
+    <li><span>Education</span><div>Dual Degree (B.Tech + M.Tech), IIT Madras · CGPA 8.45</div></li>
+    <li><span>Led</span><div>Avishkar Hyperloop: 70+ engineers, India's first Hyperloop test facility</div></li>
+    <li><span>IP</span><div>Co-inventor on 2 granted Indian patents, 3 more filed</div></li>
+    <li><span>Based in</span><div>Bangalore, India</div></li>
+   </ul>
+  </div>
+  <div class="pillars">
+   <div class="card pillar"><div class="ic">1</div><h3>Find the real problem</h3><p>Joined installs, revisits and telemetry on <b>18,785 kits</b>, and used diff-in-diff to overturn a “fit more kits” rule.</p></div>
+   <div class="card pillar"><div class="ic">2</div><h3>Define and verify the fix</h3><p>Wrote the PRDs and control logic, then <b>verified vendor firmware</b> and audited BoM vs Gerber before production.</p></div>
+   <div class="card pillar"><div class="ic">3</div><h3>Ship it with suppliers</h3><p>Ran PCB, harness, tooling and contract-manufacturing suppliers to <b>3 production pilots</b> in my first 6 months.</p></div>
+   <div class="card pillar"><div class="ic">4</div><h3>Lead and fund big builds</h3><p>Won <b>₹10 Cr+</b> from Indian Railways (RDSO) and led 70+ engineers on a 422 m Hyperloop facility.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- CASES -->
+<section id="cases"><div class="wrap">
+ <div class="lvl">LEVEL 03 · CASE STUDIES</div>
+ <h2>Problems I owned, start to finish</h2>
+ <p class="lead">Each case is a short story: the problem, the evidence, what I built and the result. The order changes with the lens you pick above.</p>
+ <div class="tabs" id="tabs"></div>
+ <div id="caseWrap"></div>
+</div></section>
+
+<!-- 3D WORKSHOP -->
+<section id="workshop"><div class="wrap">
+ <div class="lvl">LEVEL 04 · 3D MODELS</div>
+ <h2>Block-built models of the hardware</h2>
+ <p class="lead">Original voxel models made from scratch to explain how each system works. They are concepts, not the real designs: no real dimensions, layouts or part numbers.</p>
+ <div class="stage" id="wsStage" style="height:560px;margin-top:24px">
+  <p class="sr">Interactive 3D concept models: the booster kit installation, the Hyperloop tube gate and the filter housing. Each tag explains one part.</p>
+  <div class="st-hint">DRAG · SCROLL TO ZOOM · CLICK THE ! TAGS</div><div class="skel"><div><div class="g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>BUILDING 3D MODEL…</p></div></div><div class="st-tag">Concept model · not the production design</div>
+  <div class="st-ex" id="wsEx">Explode <input type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Explode view"></div>
+  <div class="st-bar"><button class="pill on" data-m="kit">Booster kit</button><button class="pill" data-m="loop">Hyperloop tube gate</button><button class="pill" data-m="housing">Filter housing</button></div>
+ </div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="experience"><div class="wrap">
+ <div class="shead"><div class="lvl">LEVEL 05 · EXPERIENCE</div><h2>Where I've worked and led</h2>
+ <p class="lead">Newest first. The case studies above go deeper on the Urban Company and Hyperloop work.</p></div>
+ <div id="xp"></div>
+</div></section>
+
+<!-- PATENTS -->
+<section id="patents"><div class="wrap">
+ <div class="lvl">LEVEL 06 · PATENTS, RESEARCH &amp; AWARDS</div>
+ <h2>Co-inventor on 2 granted Indian patents, 3 more filed</h2>
+ <div class="pgrid">
+  <div class="card pat"><span class="st g">● GRANTED</span><img src="img/patent-1-thumb.webp" data-full="img/patent-1.jpg" width="320" height="256" loading="lazy" decoding="async" alt="Certificate of grant, Indian Patent No. 601846" data-zoom><h3>Segmented tube isolation and gate mechanism for vacuum transport</h3><span class="num">Indian Patent No. 601846 · 2026</span></div>
+  <div class="card pat"><span class="st g">● GRANTED</span><img src="img/patent-2-thumb.webp" data-full="img/patent-2.jpg" width="320" height="256" loading="lazy" decoding="async" alt="Certificate of grant, Indian Patent No. 592214" data-zoom><h3>Phase change material (PCM) based heat exchanger system</h3><span class="num">Indian Patent No. 592214 · 2026</span></div>
+  <div class="card pat"><span class="st f">● FILED · 2026</span><h3>Booster-pump control for water purifiers</h3><span class="num">Indian provisional application · co-inventor</span><p style="font-size:13px;color:var(--mute)">Corrected outdated values in the draft and drafted the 20-claim complete specification.</p></div>
+  <div class="card pat"><span class="st f">● FILED · 2025</span><h3>Lane-switching mechanism for Hyperloop</h3><span class="num">Provisional filing · co-inventor</span><p style="font-size:13px;color:var(--mute)">Led a team of 5; switches lanes with no moving track parts, cutting travel time and energy by 20%.</p></div>
+  <div class="card pat"><span class="st f">● FILED · 2024</span><h3>Active contact cooling for motor coils in vacuum transport</h3><span class="num">Filed Oct 2024 · co-inventor</span></div>
+ </div>
+ <div class="research">
+  <div class="card"><div class="org">RESEARCH PAPER · SUBMITTED</div><h3 style="margin-top:6px">Hydrodynamic modulation of bacterial biofilm formation via cellular motility</h3><p>Submitted to <i>Physics of Fluids</i>, Jul 2025 · 3rd of 5 authors · Advisor: Prof. Richa Karmakar. Analysed experimental flow data with PIVLab to quantify growth dynamics.</p></div>
+  <div class="card"><div class="org">DUAL DEGREE THESIS · 2025</div><h3 style="margin-top:6px">Quantitative analysis of biophysical dynamics in microbial systems</h3><p>Established velocity–vorticity correlation as an order parameter for a nutrient-driven “active fluid → solid” transition (ρ 0.96 ordered vs 0.30 disordered), and showed rotating cell pairs switch between anti-phase, uncoupled and synchronised regimes.</p></div>
+ </div>
+ <div class="card awards" style="padding:20px 22px"><h3 class="px" style="font-size:10px;color:var(--acc2)">COMPETITIONS &amp; RECOGNITION</h3>
+  <table class="tbl">
+   <tr><th scope="row">EHW</th><td><b>European Hyperloop Week, ETH Zurich</b>: 2nd in technical research (effect of shocks at high speed in vacuum); 5th overall</td><td>2024</td></tr>
+   <tr><th scope="row">EHW</th><td><b>European Hyperloop Week, University of Edinburgh</b>: 2nd in technical research (thinnest Hyperloop tube); 5th overall</td><td>2023</td></tr>
+   <tr><th scope="row">GHC</th><td><b>Global Hyperloop Competition, Chennai</b>: invited to showcase Avishkar's work; co-wrote its participation and demonstration rules with SAE India</td><td>2024</td></tr>
+   <tr><th scope="row">FounderX</th><td><b>FounderX Conference, Pondicherry</b>: invited panel speaker on the future of transportation; Most Innovative Award with the Avishkar team</td><td>2025</td></tr>
+   <tr><th scope="row">Sport</th><td>Selected for the NSO cricket team at IIT Madras, 1 of 30 from 200+ applicants</td><td></td></tr>
+  </table></div>
+</div></section>
+
+<!-- SKILLS -->
+<section id="skills"><div class="wrap">
+ <div class="lvl">LEVEL 07 · SKILLS</div>
+ <h2>Skills I bring</h2>
+ <p class="lead">Highlighted skills match the lens you picked at the top. Click one to jump to a case that used it.</p>
+ <div class="sx" id="sx"><button aria-label="Search skills">⌕</button><input id="sxq" placeholder="Search skills" aria-label="Search skills"></div>
+ <div class="sk" id="sk"></div>
+ <div class="card" style="padding:20px;margin-top:12px">
+  <h3 class="px" style="font-size:10px;color:var(--acc2)">EDUCATION</h3>
+  <table class="tbl">
+   <tr><th scope="row">2021–26</th><td><b>Dual Degree (B.Tech + M.Tech), Biological Engineering</b>, Indian Institute of Technology Madras · CGPA 8.45 / 10</td></tr>
+   <tr><th scope="row">2020</th><td>Class XII (CBSE), S.R. Public Sen. Sec. School, Kota · 92.4% · school topper (top 0.1%)</td></tr>
+   <tr><th scope="row">2020</th><td>Qualified JEE Advanced (top 5%) and JEE Main (top 8%)</td></tr>
+  </table>
+ </div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact"><div class="wrap">
+ <div class="lvl">LEVEL 08 · CONTACT</div>
+ <h2>Let's build something that works in the field</h2>
+ <div class="contact">
+  <div class="card cbox">
+   <p style="color:var(--mute)">Open to hardware product, product management and analyst roles. Based in Bangalore, India.</p>
+   <a class="big" href="mailto:prateeksharmaji007@gmail.com">prateeksharmaji007@gmail.com</a>
+   <a class="big" style="font-size:16px" href="https://www.linkedin.com/in/prateek-sharma-16-psrcs" target="_blank" rel="noopener">linkedin.com/in/prateek-sharma-16-psrcs ↗</a>
+   <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><a class="btn pri mag" href="mailto:prateeksharmaji007@gmail.com">Email me</a></div>
+   <button class="btn sec hold" id="hold"><span class="fill"></span><span class="lab">Hold to copy my email</span></button>
+  </div>
+  <div>
+   <canvas id="game" width="600" height="200" aria-label="Mini game: reach the door to reveal my email"></canvas>
+   <div class="gctl"><span id="gmsg" class="px" style="font-size:9px">BONUS: REACH THE DOOR. ARROWS MOVE, SPACE JUMPS. WATCH THE FLOOR.</span>
+    <div class="touch"><button data-k="l">◀</button><button data-k="j">▲</button><button data-k="r">▶</button></div></div>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><span>© 2026 Prateek Sharma · Bangalore, India</span><span>3D models and illustrations are original concepts, not production designs.</span></div></footer>
+
+<div id="runner"><div class="ground"></div><div id="hero-dude"><i></i></div><span class="pct" id="pct">0%</span></div>
+<div id="lb"><img alt=""></div>
+<nav id="mmenu" aria-label="Sections"><a href="#about">About</a><a href="#cases">Case studies</a><a href="#workshop">3D models</a><a href="#experience">Experience</a><a href="#patents">Patents</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/prateek-sharma-16-psrcs" target="_blank" rel="noopener">LinkedIn ↗</a></nav>
+
+<script>
+/* ================= DATA (only from the master resume) ================= */
+const SUMMARY={
+ hardware:"4 hardware programs in parallel and 3 production pilots in my first 6 months, on a consumer appliance line adding ~190k installs a year. IIT Madras dual degree, co-inventor on 2 granted Indian patents. Open to hardware product, PM and analyst roles.",
+ product:"IIT Madras engineer who owned hardware products at Urban Company from field-data problem definition and PRDs to validation, vendor management and pilot. I also evaluate pre-release frontier LLMs.",
+ analyst:"Engineer-analyst who uses SQL, Python and causal methods (diff-in-diff, cohort and failure models) to overturn wrong policies and redirect programs, from Hyperloop infrastructure to consumer appliances."};
+const KPIS={
+ hardware:[["2","granted Indian patents, +3 filed"],["~470","kit, 3-city production pilot in 3 months"],["2×","fatigue life on a filter housing fix"]],
+ product:[["4","hardware programs run in parallel"],["70+","engineers led on India's first Hyperloop test facility"],["₹10 Cr+","Indian Railways (RDSO) funding won with my proposal"]],
+ analyst:[["18,785","kits joined across installs, revisits and telemetry"],["1.2%","failure-model error in back-test (1,438 vs 1,421)"],["247k","pump runs replayed from 13,975 machines"]]};
+const ORDER={hardware:["pek","esf","led","lps","loop"],product:["pek","led","lps","loop","esf"],analyst:["pek","lps","led","esf","loop"]};
+const CASES={
+ pek:{stats:[["74%","of first failures traced to one switch"],["−99%","time without water on a field machine"],["~470","kit, 3-city pilot in 3 months"]],tab:"Booster-pump kit",org:"URBAN COMPANY · SENIOR CATEGORY MANAGER · 2026 · FLAGSHIP",title:"Booster-pump kit: fixing the kit, not fitting more of it",
+  role:"<b>My role:</b> owned problem definition, PRD v1 and v2, control logic, validation, supplier coordination and the pilot. The board was made by a supplier.",
+  skills:["RCA","Diff-in-diff","SQL","Failure modelling","PRD","Firmware verification","FMEA","Should-cost","Pilot planning","Patent drafting"],
+  steps:{Problem:["A booster kit fitted on about 15% of installs across India (~8,500 homes a year) kept failing in the field.","The standing rule was to fit more kits to fix low-pressure complaints."],
+  Evidence:["Joined installs, revisits, invoices, barcode scans and telemetry on 18,785 kits: the pressure switch caused 74% of first failures (n = 1,590).","Used diff-in-diff on install and revisit data to overturn the “fit more kits” rule (+1.7 pp kit revisits, no gain on “RO not working”).","Built a failure-projection model accurate to within 1.2% in back-test (1,438 predicted vs 1,421 actual), and a matched 2-year comparison (87% vs 59% revisit share)."],
+  "What I built":["Defined new control logic to replace the failure-prone pressure switch (details are patent-pending).","Verified the production firmware by disassembling the binary, and audited BoM vs Gerber, catching a missing connector and wrong part numbers before production.","Wrote PRD v1.0 and v2.0, the contract manufacturer's line SOP and end-of-line test, and a kit tracker (barcode → install → revisit) with Slack alerts.","Co-inventor on a provisional patent (filed Nov 2026); drafted the 20-claim complete specification."],
+  Result:["Root cause to a filed patent and a ~470-kit, 3-city production pilot (Mumbai, Bangalore, Gurgaon) within 3 months of design freeze.","On a low-pressure field machine: time without water cut 99% (29 h 34 min → 14 min) and unplanned restarts cut 94% (16 → 1) in the same 30-hour window.","FMEA projects first-year failures down 76% (19.7 → 4.7 per 100 kits). <span class='proj'>Projection, not a field result.</span>","Bottom-up should-cost identified 20.6% savings against the vendor quote; 14% closed with sourcing (team effort, ≈₹29 lakh/yr projected at full scale)."]},
+  viz:{Problem:"share",Evidence:"share","What I built":"order",Result:"water"}},
+ led:{stats:[["500","unit production pilot"],["~6 wks","from joining to pilot"],["203 / 204","repairs matched after my data fix"]],tab:"Dispensing LED change",org:"URBAN COMPANY · 2026",title:"Dispensing LED: a supplier and design change on a 20k+ unit line",
+  role:"<b>My role:</b> took over an in-flight change, owned the PRD and drove it to pilot across PCB, harness, tooling and assembly suppliers.",
+  skills:["Supplier management","Validation","PRD","SQL","Data integrity","Pilot planning"],
+  steps:{Problem:["An in-flight supplier and design change on a 20k+ unit purifier line needed an owner, about 6 weeks before pilot."],
+   Evidence:["Fixed a data join in the reliability tracker (52 → 203 of 204 repairs matched).","Showed the falling field rate came from a different change, stopping a false success claim."],
+   "What I built":["Coordinated PCB, harness, tooling and assembly suppliers.","Kept the mould change retrofit-compatible so existing nozzle stock was not stranded.","Ran fitment, connector and continuous / cyclic life validation."],
+   Result:["Delivered a 500-unit production pilot ~6 weeks after joining."]},
+  viz:{Problem:"match",Evidence:"match","What I built":"match",Result:"match"}},
+ esf:{stats:[["2×","fatigue life (94k–95k cycles)"],["0","failures in two labs"],["10 wks","first test to released part"]],tab:"Filter housing",org:"URBAN COMPANY · 2026",title:"Filter housing: threaded joint → push-fit",
+  role:"<b>My role:</b> validation owner and root-cause lead. The housing itself was designed by the supplier.",
+  skills:["RCA","Validation","DFM","ECN management","Supplier management"],
+  steps:{Problem:["A leak-prone threaded filter-housing joint was being replaced with a push-fit, and the new cap failed its first fatigue tests."],
+   Evidence:["Two fatigue rounds: 10 of 10 parts burst below 56k cycles.","Root-caused it to a missing fillet at a sharp internal corner, not wall thickness."],
+   "What I built":["Compiled the ECN evidence pack: fatigue, burst (410–430 psi), pull, hydrostatic and migration tests.","Cap weight 220 g → 150 g."],
+   Result:["The fix passed 94k–95k cycles at 150 psi with zero failures in two labs, about 2× the life.","First fatigue test to a released production part in 10 weeks (part code for a 2,000-unit pilot)."]},
+  viz:{Problem:"fatigue",Evidence:"fatigue","What I built":"fatigue",Result:"fatigue"}},
+ lps:{stats:[["2 wks","problem to test-ready handover"],["247k","runs replayed, 13,975 machines"],["97%","switch dips on healthy machines"]],tab:"Switch-free pump control",org:"URBAN COMPANY · 2026 · FEASIBILITY",title:"Switch-free pump control in two weeks",
+  role:"<b>My role:</b> took it from problem statement to a test-ready handover. Feasibility only: not deployed.",
+  skills:["Sensor trade study","FTO analysis","Simulation","C","Telemetry analysis","Python"],
+  steps:{Problem:["Each purifier has a low-pressure switch that stops its pump. Could pump control work without it?"],
+   Evidence:["Replayed the new rules on 247k runs from 13,975 machines: 97% of switch dips hit healthy machines, so the switch was stopping machines that were fine.","Fleet telemetry ruled out a one-size-fits-all design: 2.9% of machines caused 67% of trips."],
+   "What I built":["5-option sensor trade study and competitor-patent freedom-to-operate mapping.","A ~60-parameter physics simulator and reference C firmware (11 scenarios passing)."],
+   Result:["A test-ready handover in two weeks, with the lab plan chained backwards from the rules so lab time goes only to numbers that matter."]},
+  viz:{Problem:"dips",Evidence:"dips","What I built":"dips",Result:"dips"}},
+ loop:{stats:[["70+","engineers led"],["₹10 Cr+","RDSO funding won"],["422 m","India’s first Hyperloop test facility"]],tab:"Avishkar Hyperloop",org:"IIT MADRAS · TEAM HEAD 2023–24 · MEMBER 2022–23",title:"India's first Hyperloop test facility",
+  role:"<b>My role:</b> Team Head of Avishkar Hyperloop, India's government-supported student Hyperloop R&amp;D team at the Centre for Innovation, IIT Madras.",
+  skills:["Leadership","Fundraising","Vendor management","Simulation","Ansys","Patent drafting"],
+  steps:{Problem:["Build a subscale pod prototype and India's first Hyperloop test facility (422 m) as a student team."],
+   Evidence:["Designed the vacuum steel tube at 48% lower cost than the industry standard, through simulation and failure testing.","Cut tube evacuation time 20% by writing vacuum-pump specifications; technical engineer on the pump tender."],
+   "What I built":["Led a 70+ engineer, 4-tier team.","Managed construction of the ~₹7 Cr vacuum tube with L&amp;T and ArcelorMittal, from finances to shipments and testing.","Engineered a cabin life-support system (CO₂ absorption, O₂ generation, cooling).","Co-wrote the rules for Asia's first Hyperloop competition (Global Hyperloop Competition) with SAE India."],
+   Result:["Secured ₹10 Cr+ funding from Indian Railways (RDSO) by writing and presenting the proposal.","European Hyperloop Week: 2nd in technical research in 2023 (Edinburgh) and 2024 (ETH Zurich); 5th overall both years.","Co-inventor on a granted patent for a segmented tube isolation gate (re-pressurisation time and energy cut by 35%)."]},
+  viz:{Problem:"loop",Evidence:"loop","What I built":"loop",Result:"loop"}}
+};
+const SKILLS={
+ "Hardware and reliability":["RCA","FMEA","DFM","ECN management","Validation","Supplier management","Firmware verification","Pilot planning"],
+ "Data and AI":["SQL","Python","Diff-in-diff","Failure modelling","Telemetry analysis","Simulation","LLM evaluation"],
+ "Product":["PRD","Pilot planning","Should-cost","Sensor trade study","Leadership","Fundraising","Vendor management"],
+ "Tools and IP":["Ansys","C","Patent drafting","FTO analysis","Data integrity"]};
+const LENS_SK={hardware:["RCA","FMEA","DFM","Validation","Firmware verification","Supplier management"],product:["PRD","Pilot planning","Leadership","Fundraising","Vendor management","Should-cost"],analyst:["SQL","Python","Diff-in-diff","Failure modelling","Telemetry analysis","Data integrity"]};
+/* ================= UI ================= */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let lens='hardware';
+function countUp(el,txt){const m=txt.match(/^([^\d]*)([\d,.]+)(.*)$/);if(!m||matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=txt;return;}
+ const tgt=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,comma=m[2].includes(',');let i=0;const N=24;
+ const f=()=>{i++;let v=tgt*i/N;let s=dec?v.toFixed(dec):Math.round(v).toString();if(comma)s=Number(s).toLocaleString('en-IN');el.textContent=m[1]+s+m[3];if(i<N)setTimeout(f,30);else el.textContent=txt;};f();}
+function renderLens(){ $('#summary').textContent=SUMMARY[lens];
+ $('#kpis').innerHTML=KPIS[lens].map(k=>`<div class="card kpi"><b></b><span>${k[1]}</span></div>`).join('');
+ $$('#kpis b').forEach((b,i)=>countUp(b,KPIS[lens][i][0]));
+ $$('#lens .pill').forEach(p=>p.classList.toggle('on',p.dataset.l===lens));
+ renderTabs(ORDER[lens][0]);
+ $$('#sk .chip').forEach(c=>c.classList.toggle('lensed',LENS_SK[lens].includes(c.textContent)));}
+$$('#lens .pill').forEach(p=>p.onclick=()=>{lens=p.dataset.l;renderLens();});
+/* cases */
+function vizHTML(kind){
+ if(kind==='share')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">WHAT CAUSED FIRST FAILURES · n = 1,590</div><div class="brow"><span>Pressure switch</span><b style="color:var(--acc)">74%</b></div><div class="bar"><i data-w="74"></i></div><div class="brow"><span style="color:var(--mute)">All other causes</span><b style="color:var(--mute)">26%</b></div><div class="bar"><i data-w="26" style="background:#555"></i></div><div class="cap">Redrawn from numbers on my resume; no internal data shown.</div></div>`;
+ if(kind==='water')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">TIME WITHOUT WATER · SAME 30-HOUR WINDOW</div><div class="brow"><span>Before</span><b style="color:var(--bad)">29 h 34 min</b></div><div class="bar"><i data-w="98.6" style="background:var(--bad)"></i></div><div class="brow"><span>After</span><b style="color:var(--ok)">14 min</b></div><div class="bar"><i data-w="0.8" style="background:var(--ok)"></i></div><div class="brow" style="margin-top:18px"><span>Unplanned restarts</span><b>16 → 1</b></div><div class="cap">One low-pressure field machine.</div></div>`;
+ if(kind==='order')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">WHERE THE KIT SITS · PLUMBING ORDER</div><div class="tagrow" style="margin-top:12px">${['Home tap','Kit IN','Inlet mesh (proposed)','Booster pump','Non-return valve','Kit OUT','Purifier'].map(x=>`<span class="chip" style="cursor:default">${x}</span>`).join(`<b style="color:var(--acc);align-self:center">›</b>`)}</div><div class="cap">Control logic is patent-pending and not shown. See the 3D model below.</div></div>`;
+ if(kind==='states')return `<div class="viz">${statesSVG()}<div class="cap">Simplified illustration of a 5-state pump controller.</div></div>`;
+ if(kind==='match')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">REPAIRS MATCHED IN THE RELIABILITY TRACKER</div><div class="brow"><span>Before my fix</span><b>52 / 204</b></div><div class="bar"><i data-w="25.5" style="background:#555"></i></div><div class="brow"><span>After</span><b style="color:var(--acc)">203 / 204</b></div><div class="bar"><i data-w="99.5"></i></div><div class="brow" style="margin-top:18px"><span>Production pilot</span><b style="color:var(--acc2)">500 units · ~6 weeks in</b></div></div>`;
+ if(kind==='fatigue')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">FATIGUE LIFE AT 150 PSI (THOUSAND CYCLES)</div><div class="brow"><span>Before: all 10 burst below</span><b style="color:var(--bad)">56k</b></div><div class="bar"><i data-w="58" style="background:var(--bad)"></i></div><div class="brow"><span>After fillet fix, 0 failures</span><b style="color:var(--ok)">94k–95k</b></div><div class="bar"><i data-w="99" style="background:var(--ok)"></i></div><div class="brow" style="margin-top:18px"><span>Burst · cap weight</span><b>410–430 psi · 220 → 150 g</b></div></div>`;
+ if(kind==='dips')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">247K RUNS · 13,975 MACHINES</div><div class="brow"><span>Switch dips on healthy machines</span><b style="color:var(--acc)">97%</b></div><div class="bar"><i data-w="97"></i></div><div class="brow"><span>Trips caused by just 2.9% of machines</span><b style="color:var(--acc2)">67%</b></div><div class="bar"><i data-w="67" style="background:var(--acc2)"></i></div><div class="cap">Why a fixed threshold lost to a per-machine learned baseline.</div></div>`;
+ if(kind==='loop')return `<div class="viz"><div class="mono" style="font-size:12px;color:var(--mute)">AVISHKAR HYPERLOOP IN NUMBERS</div><div class="kpis" style="grid-template-columns:1fr 1fr;margin-top:12px"><div class="card kpi"><b>422 m</b><span>test facility</span></div><div class="card kpi"><b>70+</b><span>engineers led</span></div><div class="card kpi"><b>₹10 Cr+</b><span>RDSO funding</span></div><div class="card kpi"><b>−48%</b><span>tube cost vs standard</span></div></div></div>`;
+ return '';}
+function statesSVG(){const s=(x,y,w,t,c)=>`<g><rect x="${x}" y="${y}" width="${w}" height="34" fill="#141518" stroke="${c}" stroke-width="3"/><text x="${x+w/2}" y="${y+22}" fill="${c}" font-family="JetBrains Mono" font-size="12" font-weight="700" text-anchor="middle">${t}</text></g>`;
+ return `<svg viewBox="0 0 420 210" width="100%"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9b9ea6"/></marker></defs><g stroke="#9b9ea6" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M100 37H150"/><path d="M250 37H300"/><path d="M350 54V140"/><path d="M300 157H250"/><path d="M190 140 L200 56"/><path d="M320 140 L240 56"/></g>${s(10,20,90,'Start','#4fa3ff')}${s(150,20,100,'Idle','#4fa3ff')}${s(300,20,100,'Check','#ffc53d')}${s(300,140,100,'Pumping','#3ddc84')}${s(130,140,120,'Dry-run rest','#ff5a5f')}</svg>`;}
+function renderTabs(active){const ord=ORDER[lens];
+ $('#tabs').innerHTML=ord.map(k=>`<button class="pill ${k===active?'on':''}" data-c="${k}">${CASES[k].tab}</button>`).join('');
+ $$('#tabs .pill').forEach(b=>b.onclick=()=>renderTabs(b.dataset.c));
+ const c=CASES[active];const names=Object.keys(c.steps);
+ $('#caseWrap').innerHTML=`<div class="card case on"><div class="chead"><div><div class="org">${c.org}</div><h3 style="margin-top:6px">${c.title}</h3><p class="role">${c.role}</p></div><div class="tagrow" style="max-width:380px">${c.skills.map(s=>`<span class="chip">${s}</span>`).join('')}</div></div>
+ <div class="cstats">${c.stats.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><div style="height:18px"></div>
+ <div class="steps">${names.map((n,i)=>`<button class="step ${i==0?'on':''}" data-s="${n}">${i+1} · ${n}</button>`).join('')}<button class="step" data-s="__all">Show all</button></div><div class="sbody" id="sbody"></div></div>`;
+ const show=n=>{$$('.step').forEach(b=>b.classList.toggle('on',b.dataset.s===n));
+  const items=n==='__all'?names.flatMap(k=>c.steps[k]):c.steps[n];const vk=n==='__all'?c.viz.Result:c.viz[n];
+  $('#sbody').innerHTML=`<ul>${items.map(t=>`<li>${t}</li>`).join('')}</ul>${vizHTML(vk)}`;
+  requestAnimationFrame(()=>setTimeout(()=>$$('#sbody .bar i').forEach(i=>i.style.width=i.dataset.w+'%'),60));};
+ $$('.step').forEach(b=>b.onclick=()=>show(b.dataset.s));show(names[0]);}
+/* skills */
+$('#sk').innerHTML=Object.entries(SKILLS).map(([h,l])=>`<div class="card"><h3>${h.toUpperCase()}</h3><div class="tagrow">${[...new Set(l)].map(s=>`<span class="chip">${s}</span>`).join('')}</div></div>`).join('')
+ +`<div class="card" style="grid-column:1/-1"><h3>TOOLS</h3><div class="tagrow">${"SQL (Snowflake, Redash)|Python (pandas, scikit-learn, LightGBM)|Ansys|Fusion 360|SpaceClaim|AutoCAD|MATLAB|PIVLab|GROMACS|C|Excel|MLflow|Docker|Google Cloud|Claude Code".split('|').map(s=>`<span class="chip" style="cursor:default">${s}</span>`).join('')}</div></div>`;
+$$('#sk .chip').forEach(ch=>ch.onclick=()=>{const k=ORDER[lens].find(id=>CASES[id].skills.includes(ch.textContent))||Object.keys(CASES).find(id=>CASES[id].skills.includes(ch.textContent));if(!k)return;renderTabs(k);document.getElementById('cases').scrollIntoView();setTimeout(()=>$$('#caseWrap .chip').forEach(c=>c.classList.toggle('hl',c.textContent===ch.textContent)),300);});
+const XP=[
+ {g:"WORK"},
+ {cur:1,when:"Jul – Dec 2026",org:"URBAN COMPANY · BANGALORE",t:"Senior Category Manager, Native RO (hardware product development)",pts:["Owned 4 hardware programs in parallel on an in-house RO purifier line (~190k installs in 2026, Jan–Oct).","Booster-pump kit: root cause to a filed patent and a ~470-kit, 3-city production pilot within 3 months of design freeze.","Dispensing LED change: 500-unit production pilot ~6 weeks after joining. Filter housing: released production part in 10 weeks.","Showed a packaging change did not raise damage (0.20% vs 0.18%), preventing a rollback; built damage and “no water” dashboards with daily Slack alerts."],c:"pek"},
+ {cur:1,when:"May 2026 – now",org:"DATAANNOTATION · REMOTE",t:"AI Model Evaluator (part-time)",pts:["Evaluated pre-release frontier LLMs across 78 tasks.","Built adversarial tests and rubrics that made model errors reproducible."]},
+ {when:"May – Jul 2025",org:"MACHFLY · DRDO-BACKED AEROSPACE STARTUP",t:"Structural Analyst Intern",pts:["Structural and material optimisation of a missile aero body, nozzle and UCAV structure.","Improved high-load structural performance by 8% with topology optimisation and FEA.","Cut component weight 30% and cost 10% through material and process changes."]},
+ {when:"Dec 2024 – Jan 2025",org:"AERODOME · DRONE AND SWARM STARTUP",t:"Founder's Office Intern",pts:["Built investor presentations that helped secure $20K in seed funding within 6 months.","Analysed 50+ competitors and identified 3 growth opportunities that shaped the product roadmap."],last:1},
+ {g:"LEADERSHIP"},
+ {when:"2023 – 24",org:"AVISHKAR HYPERLOOP · IIT MADRAS",t:"Team Head",pts:["Led a 70+ engineer, 4-tier team to build a subscale pod and India's first Hyperloop test facility (422 m).","Secured ₹10 Cr+ from Indian Railways (RDSO) by writing and presenting the proposal.","Managed the ~₹7 Cr vacuum tube build with L&amp;T and ArcelorMittal."],c:"loop"},
+ {when:"2022 – 23",org:"AVISHKAR HYPERLOOP · IIT MADRAS",t:"Team Member",pts:["Designed the vacuum steel tube at 48% lower cost than the industry standard.","Cut tube evacuation time 20% by writing vacuum-pump specifications.","Led infrastructure integration with 7 engineers; cut boarding and deboarding time to 10 minutes."]},
+ {when:"2022 – 23",org:"ALAKNANDA HOSTEL · IIT MADRAS",t:"Hostel Legislator",pts:["Elected by 400+ residents; managed a ₹10 lakh+ hostel budget.","Member, International and Alumni Relations standing committee."]},
+ {when:"2022",org:"SHAASTRA · IIT MADRAS TECH FEST",t:"Coordinator",pts:["Led 10+ student teams and ran 7+ workshops and exhibitions, growing participation 20% to 1,600 students.","Organised the Junior Make-a-Thon and Tech Innovation Fair."],last:1}];
+$('#xp').innerHTML=XP.map(x=>x.g?`<div class="xgroup">${x.g}</div>`:`<div class="xrow ${x.cur?'cur':''} ${x.last?'last':''}"><div class="when">${x.when}</div><div class="card xcard"><div class="org"><span>${x.org}</span>${x.cur?'<span style="color:var(--ok)">● CURRENT</span>':''}</div><h3>${x.t}</h3><ul>${x.pts.map(p=>`<li>${p}</li>`).join('')}</ul>${x.c?`<button class="more" data-c="${x.c}">Read the case study →</button>`:''}</div></div>`).join('');
+$$('#xp .more').forEach(b=>b.onclick=()=>{renderTabs(b.dataset.c);document.getElementById('cases').scrollIntoView();});
+/* nav highlight + reveal */
+const secs=['top','about','cases','workshop','experience','patents','skills','contact'];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');}),{threshold:.12});$$('.reveal').forEach(r=>io.observe(r));
+/* lightbox */
+$$('[data-zoom]').forEach(im=>im.onclick=()=>{$('#lb img').src=im.dataset.full||im.src;$('#lb img').alt=im.alt;$('#lb').style.display='flex';});$('#lb').onclick=()=>$('#lb').style.display='none';
+/* game mode toggle */
+$('#gm').onclick=()=>{document.body.classList.toggle('game');$('#gm').classList.toggle('on');};
+/* scroll runner */
+const runner=$('#runner'),dude=$('#hero-dude');let gaps=[];
+function layoutRunner(){$$('#runner .gap,#runner .flag').forEach(e=>e.remove());const H=document.documentElement.scrollHeight-innerHeight;gaps=[];
+ secs.slice(1).forEach((id,i)=>{const el=document.getElementById(id);const f=Math.min(.98,(el.offsetTop-80)/H);const x=f*(innerWidth-90)+8;gaps.push(x);
+  const g=document.createElement('div');g.className='gap';g.style.left=(x-14)+'px';runner.appendChild(g);
+  const fl=document.createElement('div');fl.className='flag';fl.style.left=(x+16)+'px';fl.textContent='L'+String(i+2).padStart(2,'0');runner.appendChild(fl);});}
+let lastX=0;
+function onScroll(){const H=document.documentElement.scrollHeight-innerHeight;const p=H>0?scrollY/H:0;const x=p*(innerWidth-90)+8;
+ if(gaps.some(g=>(lastX<g&&x>=g-10)||(lastX>g&&x<=g+10))&&!dude.classList.contains('jump')){dude.classList.add('jump');setTimeout(()=>dude.classList.remove('jump'),450);}
+ lastX=x;dude.style.left=x+'px';$('#pct').textContent=Math.round(p*100)+'%';
+ let cur='top';secs.forEach(id=>{const el=document.getElementById(id);if(el.getBoundingClientRect().top<160)cur=id;});
+ $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{layoutRunner();onScroll();});
+addEventListener('load',()=>{layoutRunner();onScroll();});
+renderLens();
+
+/* ================= MINI GAME (original) ================= */
+(()=>{const cv=$('#game'),g=cv.getContext('2d');const W=600,Hh=200,T=20;
+ const keys={l:0,r:0,j:0};let P,tiles,won=false,deaths=0,spikeUp=false;
+ function reset(){P={x:24,y:120,vx:0,vy:0,on:false};spikeUp=false;
+  tiles=[];for(let i=0;i<30;i++){if(i===9||i===10||i===19)continue;tiles.push({x:i*T,y:180,fall:0,trap:i===14||i===23});}
+  tiles.push({x:180,y:130,fall:0},{x:200,y:130,fall:0},{x:380,y:120,fall:0},{x:400,y:120,fall:0});}
+ reset();
+ const door={x:560,y:140,w:22,h:40};const spikeX=300;
+ function msg(t){$('#gmsg').textContent=t;}
+ function step(){if(won)return draw();
+  P.vx=(keys.r-keys.l)*2.4;P.vy+=.42;if(keys.j&&P.on){P.vy=-7.6;P.on=false;}
+  P.x+=P.vx;P.x=Math.max(0,Math.min(W-14,P.x));P.y+=P.vy;P.on=false;
+  for(const t of tiles){if(t.fall)t.y+=t.fall+=.3;
+   if(P.x+14>t.x&&P.x<t.x+T&&P.y+18>t.y&&P.y+18-P.vy<=t.y+2&&P.vy>=0){P.y=t.y-18;P.vy=0;P.on=true;if(t.trap&&!t.fall)setTimeout(()=>t.fall=.5,160);}}
+  if(P.x>spikeX-60&&!spikeUp){spikeUp=true;}
+  if(spikeUp&&P.x+14>spikeX&&P.x<spikeX+20&&P.y+18>170){die('SPIKES! THEY WERE NOT THERE A SECOND AGO.');return;}
+  if(P.y>Hh+30){die(deaths?'THE FLOOR LIED AGAIN. TRY ONCE MORE.':'THAT TILE WAS A TRAP. TRY AGAIN.');return;}
+  if(P.x+14>door.x&&P.x<door.x+door.w&&P.y+18>door.y){won=true;msg('YOU MADE IT! EMAIL: prateeksharmaji007@gmail.com');}
+  draw();}
+ function die(t){deaths++;msg(t+' DEATHS: '+deaths);reset();}
+ function draw(){g.fillStyle='#0b0b0d';g.fillRect(0,0,W,Hh);
+  g.fillStyle='#16171a';for(let x=0;x<W;x+=40)for(let y=0;y<Hh;y+=40)if((x+y)/40%2)g.fillRect(x,y,40,40);
+  for(const t of tiles){g.fillStyle='#3a3c42';g.fillRect(t.x,t.y,T,T);g.fillStyle='#4a4c53';g.fillRect(t.x,t.y,T,4);g.fillStyle='#2a2b2f';g.fillRect(t.x+T-3,t.y,3,T);}
+  if(spikeUp){g.fillStyle='#ff5a5f';for(let i=0;i<4;i++){g.beginPath();g.moveTo(spikeX+i*5,180);g.lineTo(spikeX+i*5+2.5,168);g.lineTo(spikeX+i*5+5,180);g.fill();}}
+  g.fillStyle='#ff6a13';g.fillRect(door.x,door.y,door.w,door.h);g.fillStyle='#ffc53d';g.fillRect(door.x+15,door.y+20,3,3);
+  g.fillStyle='#ffc53d';g.font='8px "Press Start 2P"';g.fillText('HIRE',door.x-6,door.y-6);
+  // player: original hard-hat engineer
+  const x=Math.round(P.x),y=Math.round(P.y);g.fillStyle='#ffc53d';g.fillRect(x+1,y,12,4);g.fillStyle='#f1c7a0';g.fillRect(x+3,y+4,8,5);g.fillStyle='#ff6a13';g.fillRect(x+1,y+9,12,6);g.fillStyle='#2d2f34';g.fillRect(x+2,y+15,4,3);g.fillRect(x+8,y+15,4,3);
+  if(won){g.fillStyle='rgba(0,0,0,.6)';g.fillRect(0,0,W,Hh);g.fillStyle='#ffc53d';g.font='14px "Press Start 2P"';g.textAlign='center';g.fillText('LEVEL CLEAR!',W/2,90);g.font='9px "Press Start 2P"';g.fillStyle='#f3f3f3';g.fillText('prateeksharmaji007@gmail.com',W/2,120);g.textAlign='left';}}
+ let active=false;new IntersectionObserver(e=>active=e[0].isIntersecting).observe(cv);
+ (function loop(){if(active)step();requestAnimationFrame(loop);})();
+ const map={ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',Space:'j',ArrowUp:'j',KeyW:'j'};
+ addEventListener('keydown',e=>{if(!active||!map[e.code])return;keys[map[e.code]]=1;e.preventDefault();});
+ addEventListener('keyup',e=>{if(map[e.code])keys[map[e.code]]=0;});
+ $$('.touch button').forEach(b=>{const k=b.dataset.k;b.ontouchstart=e=>{keys[k]=1;e.preventDefault();};b.ontouchend=()=>keys[k]=0;b.onmousedown=()=>keys[k]=1;b.onmouseup=()=>keys[k]=0;});
+ cv.onclick=()=>{if(won){won=false;deaths=0;reset();msg('BONUS: REACH THE DOOR. ARROWS MOVE, SPACE JUMPS. WATCH THE FLOOR.');}};
+ draw();})();
+</script>
+
+<!-- ================= VOXEL 3D (original concept models) ================= -->
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {CSS2DRenderer,CSS2DObject} from 'three/addons/renderers/CSS2DRenderer.js';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const box=new THREE.BoxGeometry(1,1,1);
+function shadeTex(){const c=document.createElement('canvas');c.width=c.height=8;const x=c.getContext('2d');
+ for(let i=0;i<8;i++)for(let j=0;j<8;j++){const v=225+Math.floor(Math.random()*30);x.fillStyle=`rgb(${v},${v},${v})`;x.fillRect(i,j,1,1);}
+ x.fillStyle='rgba(0,0,0,.18)';x.fillRect(0,7,8,1);x.fillRect(7,0,1,8);
+ const t=new THREE.CanvasTexture(c);t.magFilter=THREE.NearestFilter;t.minFilter=THREE.NearestFilter;t.colorSpace=THREE.SRGBColorSpace;return t;}
+const TEX=shadeTex();
+/* voxel builder: collect voxels per part, build one InstancedMesh per part */
+class Part{constructor(name,opts={}){this.name=name;this.v=[];this.opts=opts;this.group=new THREE.Group();this.dir=opts.dir||new THREE.Vector3();}
+ add(x,y,z,c){this.v.push([x,y,z,c]);}
+ fill(x0,y0,z0,x1,y1,z1,c,hollow=false){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++){if(hollow&&x>x0&&x<x1&&y>y0&&y<y1&&z>z0&&z<z1)continue;this.add(x,y,z,c);}}
+ cyl(axis,cx,cy,r,a0,a1,c,hollow=false){for(let a=a0;a<=a1;a++)for(let i=-r;i<=r;i++)for(let j=-r;j<=r;j++){const d=Math.hypot(i,j);if(d>r+.3)continue;if(hollow&&d<r-1.2)continue;
+  if(axis==='x')this.add(a,cy+i,cx+j,c);else if(axis==='y')this.add(cx+i,a,cy+j,c);else this.add(cx+i,cy+j,a,c);}}
+ build(){const m=new THREE.InstancedMesh(box,new THREE.MeshStandardMaterial({map:TEX,roughness:.85,metalness:0,transparent:!!this.opts.opacity,opacity:this.opts.opacity||1,depthWrite:!this.opts.opacity}),this.v.length);
+  const o=new THREE.Object3D(),col=new THREE.Color();this.v.forEach(([x,y,z,c],i)=>{o.position.set(x,y,z);o.updateMatrix();m.setMatrixAt(i,o.matrix);col.set(c).offsetHSL(0,0,(Math.random()-.5)*.06);m.setColorAt(i,col);});
+  this.group.add(m);this.base=new THREE.Vector3();return this;}}
+const C={shell:'#d9dde3',lid:'#c3c8d1',motor:'#8d939e',head:'#ff6a13',board:'#2f8f57',chip:'#1a1a1a',sensor:'#ffc53d',pipe:'#4fa3ff',water:'#7cc7ff',tube:'#b9c3d6',gate:'#ff6a13',pod:'#f3f3f3',frame:'#5b5f68',cap:'#ffc53d',body:'#c9ced8',fillet:'#3ddc84'};
+class VP{constructor(o={}){this.v=[];this.o=o;this.g=this.group=new THREE.Group();this.dir=o.dir||new THREE.Vector3();}
+ add(x,y,z,c){this.v.push([x,y,z,c]);return this;}
+ fill(x0,y0,z0,x1,y1,z1,c,hollow){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++){if(hollow&&x>x0&&x<x1&&y>y0&&y<y1&&z>z0&&z<z1)continue;this.add(x,y,z,c);}return this;}
+ cyl(ax,a0,a1,p,q,rad,c,hollow){for(let a=a0;a<=a1;a++)for(let i=-rad;i<=rad;i++)for(let j=-rad;j<=rad;j++){const d=Math.hypot(i,j);if(d>rad+.35||(hollow&&d<rad-1.1))continue;
+  if(ax==='x')this.add(a,p+i,q+j,c);else if(ax==='y')this.add(p+i,a,q+j,c);else this.add(p+i,q+j,a,c);}return this;}
+ path(pts,c){for(let k=0;k<pts.length-1;k++){const[a,b]=[pts[k],pts[k+1]];const n=Math.max(Math.abs(b[0]-a[0]),Math.abs(b[1]-a[1]),Math.abs(b[2]-a[2]));for(let t=0;t<=n;t++)this.add(Math.round(a[0]+(b[0]-a[0])*t/n),Math.round(a[1]+(b[1]-a[1])*t/n),Math.round(a[2]+(b[2]-a[2])*t/n),c);}return this;}
+ build(){const m=new THREE.InstancedMesh(box,new THREE.MeshStandardMaterial({map:TEX,roughness:.85,transparent:!!this.o.op,opacity:this.o.op||1,depthWrite:!this.o.op}),this.v.length);
+  const o=new THREE.Object3D(),col=new THREE.Color();this.v.forEach(([x,y,z,c],i)=>{o.position.set(x,y,z);o.scale.setScalar(this.o.s||1);o.updateMatrix();m.setMatrixAt(i,o.matrix);col.set(c).offsetHSL(0,0,(Math.random()-.5)*.05);m.setColorAt(i,col);});
+  this.g.add(m);return this;}}
+/* booster kit: concept installation in the real plumbing order (no control logic shown) */
+function makeKit(){const P={};
+P.wall=new VP();for(let x=-40;x<=30;x++)for(let y=-18;y<=16;y++){const g=(x%4===0||y%4===0);P.wall.add(x,y,-13,g?'#7d7973':'#a9a398');}P.wall.build();
+P.floor=new VP();for(let x=-40;x<=30;x++)for(let z=-13;z<=12;z++)P.floor.add(x,-19,z,(Math.floor(x/3)+Math.floor(z/3))%2?'#2a2b2f':'#232428');P.floor.build();
+/* 1 home tap: angle valve on the wall */
+P.tap=new VP();P.tap.fill(-34,1,-12,-33,2,-12,'#bfc6cf');P.tap.fill(-35,0,-11,-32,3,-9,'#d7dde4');P.tap.fill(-34,4,-10,-33,6,-10,'#e25555');P.tap.fill(-35,6,-11,-32,6,-9,'#e25555');P.tap.fill(-34,-2,-10,-33,-1,-10,'#d7dde4');P.tap.build();
+/* booster box: shell + lid + bulkheads */
+P.shell=new VP({op:.2});P.shell.fill(-20,-12,-11,4,1,-1,'#d9dde3',true);P.shell.v=P.shell.v.filter(v=>v[1]!==1);P.shell.build();
+P.lid=new VP({dir:new THREE.Vector3(0,10,4)});P.lid.fill(-20,2,-11,4,2,-1,'#c3c8d1');P.lid.fill(-19,3,-6,-14,3,-6,'#8d939e');P.lid.build();
+P.bulk=new VP();P.bulk.cyl('x',-22,-20,-6,-6,1,'#f1f1f1');P.bulk.cyl('x',-21,-21,-6,-6,2,'#ff6a13');P.bulk.cyl('x',4,6,-4,-6,1,'#f1f1f1');P.bulk.cyl('x',5,5,-4,-6,2,'#ff6a13');P.bulk.build();
+/* 3 inlet mesh (proposed) */
+P.mesh=new VP({op:.6,dir:new THREE.Vector3(0,6,6)});P.mesh.cyl('x',-18,-15,-6,-6,1,'#ffc53d',true);P.mesh.build();
+/* 4 booster pump: motor can + diaphragm head + ports + feet */
+P.pump=new VP({dir:new THREE.Vector3(0,4,9)});P.pump.cyl('x',-13,-7,-8,-6,2,'#8d939e');P.pump.cyl('x',-6,-6,-8,-6,3,'#5b5f68');P.pump.cyl('x',-5,-3,-8,-6,3,'#2b2d33');
+for(const[y,z]of[[-10,-8],[-6,-4],[-6,-8],[-10,-4]])P.pump.add(-2,y,z,'#c9ced8');
+P.pump.fill(-12,-11,-8,-11,-11,-4,'#5b5f68');P.pump.fill(-8,-11,-8,-7,-11,-4,'#5b5f68');P.pump.fill(-12,-12,-8,-11,-12,-4,'#1a1a1a');P.pump.fill(-8,-12,-8,-7,-12,-4,'#1a1a1a');
+P.pump.fill(-5,-4,-7,-5,-3,-7,'#f1f1f1');P.pump.fill(-3,-4,-5,-3,-3,-5,'#f1f1f1');P.pump.build();
+/* 5 NRV */
+P.nrv=new VP({dir:new THREE.Vector3(0,6,8)});P.nrv.cyl('x',-1,2,-3,-5,1,'#4fa3ff');P.nrv.add(3,-3,-5,'#f1f1f1');P.nrv.build();
+/* control board: small enclosure inside the box, on its back wall */
+P.ctrl=new VP({dir:new THREE.Vector3(2,3,10)});P.ctrl.fill(-1,-10,-10,3,-3,-9,'#3a3c42');P.ctrl.fill(0,-9,-8,2,-5,-8,'#2f8f57');P.ctrl.add(1,-4,-8,'#ff6a13');P.ctrl.build();
+/* 7 purifier with tank window + faucet */
+P.pur=new VP();P.pur.fill(12,-12,-12,26,14,-3,'#eceff2');P.pur.fill(13,8,-2,25,12,-2,'#1d1e22');P.pur.fill(15,10,-1,18,10,-1,'#3ddc84');P.pur.fill(18,-8,-2,20,-8,1,'#cfd5dc');P.pur.fill(19,-9,1,19,-10,1,'#cfd5dc');P.pur.fill(24,-10,-2,24,6,-2,'#9fb2d9');P.pur.build();
+P.purDir=new THREE.Vector3();
+/* tubes (white 1/4 inch) */
+const tIn=[[-33,-3,-10],[-33,-6,-10],[-33,-6,-6],[-23,-6,-6]];
+const tKit1=[[-19,-6,-6],[-14,-6,-6],[-14,-2,-6],[-5,-2,-6],[-5,-3,-7]];
+const tKit2=[[-3,-3,-5],[-3,-2,-5],[-2,-2,-5],[-2,-3,-5]];
+const tOut=[[7,-4,-6],[10,-4,-6],[10,-4,-6],[10,-2,-5],[11,-2,-5]];
+P.tube=new VP({op:.45});P.tube.path(tIn,'#f4f4f4');P.tube.path(tOut,'#f4f4f4');P.tube.build();
+P.tubeK=new VP({op:.45,dir:new THREE.Vector3(0,4,9)});P.tubeK.path([[-14,-6,-6],[-14,-2,-6],[-6,-2,-6],[-5,-2,-7]],'#f4f4f4');P.tubeK.path([[-3,-2,-5],[-2,-3,-5]],'#f4f4f4');P.tubeK.build();
+/* cable: power from the box to a floor socket */
+P.cab=new VP();P.cab.path([[2,-11,-10],[2,-13,-12],[2,-17,-12],[2,-18,-11]],'#151515');P.cab.fill(1,-17,-12,3,-15,-12,'#f1f1f1');P.cab.build();
+/* water tank level inside purifier window (animated) */
+const wl=new THREE.Mesh(box,new THREE.MeshStandardMaterial({color:'#4fa3ff',emissive:'#1d6fd1',emissiveIntensity:.5}));wl.scale.set(.8,16,.6);wl.position.set(24,-2,-1.6);
+ const wlP={group:new THREE.Group(),dir:new THREE.Vector3()};wlP.group.add(wl);
+ function dens(pts){const out=[];for(let k=0;k<pts.length-1;k++){const a=new THREE.Vector3(...pts[k]),b=new THREE.Vector3(...pts[k+1]);const n=Math.max(1,Math.round(a.distanceTo(b)));for(let t=0;t<n;t++)out.push(a.clone().lerp(b,t/n));}out.push(new THREE.Vector3(...pts.at(-1)));return out;}
+ const PATH=dens([[-33,-1,-10],...tIn,[-18,-6,-6],[-14,-6,-6],[-14,-2,-6],[-5,-2,-6],[-5,-3,-7],[-4,-6,-6],[-3,-3,-5],[-2,-2,-5],[0,-3,-5],[3,-3,-5],[5,-4,-6],...tOut,[14,-2,-5]]);
+ const parts=[...Object.values(P).filter(p=>p.group),wlP];
+ for(const k in P)if(P[k]&&P[k].group)P[k].name=k;wlP.name='pur';
+ return {parts,room:true,heroCam:{target:[-1,-3,-6],dir:[.3,.3,.9],span:76},build:{pur:.05,tap:.15,shell:.28,bulk:.38,mesh:.48,pump:.56,nrv:.66,ctrl:.76,tube:.88,tubeK:.88,cab:.94,lid:1.08},flow:[PATH],flowShift:(p,e)=>{if(p.x>-20&&p.x<5)p.addScaledVector(P.pump.dir,e);},anim:'kit',P,wl,cam:[23,24,84],target:[-5,-2,-6],labels:[
+  [P.tap,new THREE.Vector3(-33,8,-10),'Home tap','Angle valve on the wall. In low-pressure homes this supply is too weak for the purifier.'],
+  [P.bulk,new THREE.Vector3(-22,-3,-6),'Kit IN','Bulkhead fitting on the booster box.'],
+  [P.mesh,new THREE.Vector3(-16,0,-6),'Inlet mesh (proposed)','Proposed particle filter from the pump-failure RCA. Not fitted yet.'],
+  [P.pump,new THREE.Vector3(-10,-2,-6),'Booster pump','Boosts low tap pressure so the purifier can run.'],
+  [P.nrv,new THREE.Vector3(1,-1,-5),'NRV','Non-return valve: stops back-flow so the line stays pressurised between runs.'],
+  [P.bulk,new THREE.Vector3(6,-7,-6),'Kit OUT','Bulkhead fitting to the purifier inlet.'],
+  [P.pur,new THREE.Vector3(19,16,-6),'Purifier','Unchanged: the kit fits before it.'],
+  [P.ctrl,new THREE.Vector3(2,-12,-8),'Control board','Switches the booster on and off. How it decides is patent-pending, so it is not shown.']]};}
+function makeLoop(){const parts=[];
+ const tube=new Part('tube',{opacity:.28});tube.cyl('x',0,0,6,-24,24,C.tube,true);
+ const frames=new Part('frames');for(const x of[-8,8]){for(let y=-8;y<=8;y++)for(let z=-8;z<=8;z++){const d=Math.hypot(y,z);if(d>6.3&&(Math.abs(y)===8||Math.abs(z)===8||d<7.4))frames.add(x,y,z,C.frame);}}
+ const g1=new Part('g1');g1.fill(-8,-5,-5,-8,5,5,C.gate);const g2=new Part('g2');g2.fill(8,-5,-5,8,5,5,C.gate);
+ const pod=new Part('pod');pod.cyl('x',0,0,3,-5,5,C.pod);pod.cyl('x',0,0,2,-7,-6,C.pod);pod.cyl('x',0,0,2,6,7,C.pod);pod.cyl('x',0,0,3,-1,1,C.gate);
+ [tube,frames,g1,g2,pod].forEach(p=>{p.build();parts.push(p);});
+ return {parts,anim:'loop',labels:[[g2,new THREE.Vector3(8,7,0),'Sealed gate','Gates isolate tube segments so only one needs re-pressurising: time and energy cut by 35%. Granted Patent No. 601846.'],
+  [tube,new THREE.Vector3(-18,8,0),'Tube segment','Vacuum steel tube designed at 48% lower cost than the industry standard.']],cam:[40,24,54]};}
+function makeHousing(){const parts=[];
+ const body=new Part('body',{opacity:.55});body.cyl('y',0,0,5,-14,3,C.body,true);
+ const cap=new Part('cap',{dir:new THREE.Vector3(0,8,0)});cap.cyl('y',0,0,6,4,7,C.cap);cap.fill(-11,5,-1,-7,6,1,C.pipe);cap.fill(7,5,-1,11,6,1,C.pipe);
+ const fil=new Part('fillet',{dir:new THREE.Vector3(0,8,0)});for(let a=0;a<360;a+=10){const x=Math.round(4.5*Math.cos(a*Math.PI/180)),z=Math.round(4.5*Math.sin(a*Math.PI/180));fil.add(x,3,z,C.fillet);}
+ [body,cap,fil].forEach(p=>{p.build();parts.push(p);});
+ return {parts,labels:[[fil,new THREE.Vector3(5,4,0),'Fillet added','A missing fillet at a sharp corner, not wall thickness, caused the bursts. Fixed: 94k–95k cycles, 0 failures.'],
+  [cap,new THREE.Vector3(-10,9,0),'Push-fit joints','Replaced a leak-prone threaded joint. Cap 220 g → 150 g.']],cam:[30,16,38]};}
+const MAKERS={kit:makeKit,loop:makeLoop,housing:makeHousing};
+const bounce=x=>{const n=7.5625,d=2.75;if(x<1/d)return n*x*x;if(x<2/d)return n*(x-=1.5/d)*x+.75;if(x<2.5/d)return n*(x-=2.25/d)*x+.9375;return n*(x-=2.625/d)*x+.984375;};
+function Viewer(stageId,first,exVal,mini,hero){const st=document.getElementById(stageId);if(!st)return;
+ const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));st.prepend(r.domElement);
+ const lr=new CSS2DRenderer();Object.assign(lr.domElement.style,{position:'absolute',top:0,left:0,pointerEvents:'none'});st.appendChild(lr.domElement);
+ const scene=new THREE.Scene();scene.add(new THREE.HemisphereLight(0xffffff,0x303040,1.6));const d=new THREE.DirectionalLight(0xffffff,1.6);d.position.set(10,20,12);scene.add(d);
+ const grid=new THREE.Group();for(let x=-22;x<22;x+=2)for(let z=-22;z<22;z+=2){if(Math.hypot(x,z)>22)continue;const t=new THREE.Mesh(box,new THREE.MeshStandardMaterial({color:((x+z)/2)%2?'#202125':'#26272c',roughness:1}));t.scale.set(2,.5,2);t.position.set(x,-16,z);grid.add(t);}scene.add(grid);
+ const cam=new THREE.PerspectiveCamera(35,1,.1,500);const ctl=new OrbitControls(cam,r.domElement);ctl.enableDamping=true;ctl.autoRotate=!reduce;ctl.autoRotateSpeed=.7;ctl.enableZoom=true;
+ let cur=null,drops=[],flow=true,t0=0;let sph=null,th0=0,R0=1,buildAt=null,built=true,touched=false;ctl.addEventListener('start',()=>{touched=true;});
+ function heroFrame(){const h=cur.heroCam,tg=new THREE.Vector3(...h.target),d=new THREE.Vector3(...h.dir).normalize();const D=(h.span/2)/(Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*cam.aspect);cam.position.copy(tg).addScaledVector(d,D);ctl.target.copy(tg);sph=null;}const ex=st.querySelector('input[type=range]');
+ function size(){const w=st.clientWidth,h=st.clientHeight;r.setSize(w,h);lr.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();if(hero&&cur&&cur.heroCam)heroFrame();}
+ function load(name){if(cur){scene.remove(cur.root);cur.labelEls.forEach(l=>l.element.remove());}
+  const m=MAKERS[name]();const root=new THREE.Group();m.parts.forEach(p=>root.add(p.group));scene.add(root);m.root=root;m.labelEls=[];
+  m.labels.filter(l=>!m.room||!(mini||hero)||(hero?['Booster pump','Control board']:['Home tap','Booster pump','Control board','Purifier']).includes(l[2])).forEach(([p,pos,t,tip])=>{const el=document.createElement('button');el.type='button';el.className='lbl';el.setAttribute('aria-expanded','false');el.innerHTML=t+'<span class="tt">'+tip+'</span>';el.onclick=()=>el.setAttribute('aria-expanded',el.classList.toggle('open'));const o=new CSS2DObject(el);o.position.copy(pos);p.group.add(o);m.labelEls.push(o);});
+  drops.forEach(x=>scene.remove(x));drops=[];
+  if(m.flow){m.flow.forEach(path=>{for(let i=0;i<path.length;i+=(m.room?3:2)){const s=new THREE.Mesh(box,new THREE.MeshStandardMaterial({color:C.water,emissive:'#2f8cff',emissiveIntensity:.6}));s.scale.setScalar(m.room?.7:.6);s.userData={path,t:i};root.add(s);drops.push(s);}});}
+  const k=m.room?Math.max(1,1.65/(st.clientWidth/st.clientHeight)):innerWidth<700?1.6:1,tg=m.target||[0,-2,0],o=m.target?[0,0,0]:[0,2,0];cam.position.set(tg[0]+m.cam[0]*k,tg[1]+o[1]+m.cam[1]*k,tg[2]+m.cam[2]*k);ctl.target.set(...tg);cur=m;
+  if(hero&&m.heroCam)heroFrame();if(hero){built=false;buildAt=(m.build&&!reduce)?performance.now()/1000+.6:null;if(buildAt==null){built=true;st.classList.add('built');}}
+  grid.visible=!m.room;ctl.autoRotate=!reduce&&!m.room;ctl.minAzimuthAngle=m.room?-1.1:-Infinity;ctl.maxAzimuthAngle=m.room?1.1:Infinity;ctl.maxPolarAngle=m.room?1.45:Math.PI;
+  const exBox=st.querySelector('.st-ex');if(exBox)exBox.style.display=m.parts.some(p=>p.dir.lengthSq())?'block':'none';
+  const fb=st.querySelector('#flowBtn');if(fb)fb.style.display=m.flow?'':'none';}
+ st.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{st.querySelectorAll('[data-m]').forEach(x=>x.classList.remove('on'));b.classList.add('on');load(b.dataset.m);});
+ const fb=st.querySelector('#flowBtn');if(fb)fb.onclick=()=>{flow=!flow;fb.textContent='Water flow: '+(flow?'on':'off');};
+ if(ex&&exVal!=null)ex.value=exVal;
+ let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(st);
+ const clock=new THREE.Clock();
+ function tick(){requestAnimationFrame(tick);if(!vis)return;const dt=Math.min(clock.getDelta(),.05);t0+=dt;if(hero&&!reduce&&!touched&&cur&&cur.heroCam){if(!sph){sph=new THREE.Spherical().setFromVector3(cam.position.clone().sub(ctl.target));th0=sph.theta;R0=sph.radius;}const bt=buildAt==null?t0+2:performance.now()/1000-buildAt;sph.radius=R0*(bt<2.2?1+.22*Math.pow(1-Math.max(0,bt)/2.2,2):1);sph.theta=th0+.24*Math.sin(Math.max(0,bt-2.2)*.45);cam.position.setFromSpherical(sph).add(ctl.target);}ctl.update();
+  const e=ex?+ex.value:0;cur.parts.forEach(p=>p.group.position.copy(p.dir).multiplyScalar(e));
+  if(buildAt!=null&&!built&&cur.build){const bt=performance.now()/1000-buildAt;let done=true;cur.parts.forEach(p=>{const d=cur.build[p.name];if(d==null)return;const u=(bt-d)/.55;if(u<1)done=false;p.group.visible=u>0;if(u<1)p.group.position.y+=30*(1-bounce(Math.max(0,u)));});if(done){built=true;st.classList.add('built');}}
+  drops.forEach(s=>{s.visible=flow;if(flow&&!reduce)s.userData.t=(s.userData.t+dt*4)%s.userData.path.length;const k=Math.floor(s.userData.t);s.position.copy(s.userData.path[k]);if(cur.flowShift)cur.flowShift(s.position,e);});
+  if(cur.anim==='kit'){const c=reduce?9:t0%12,on=c>6;const lv=c<3?1:c<6?1-(c-3)*.2:Math.min(1,.4+(c-6)*.12);cur.wl.scale.y=16*lv;cur.wl.position.y=-10+8*lv;
+   drops.forEach(s=>s.visible=flow&&on&&built);if(on&&!reduce)cur.P.pump.group.position.x+=Math.sin(t0*55)*.06;}
+  if(cur.anim==='loop'){const pod=cur.parts[4].group,g1=cur.parts[2].group,g2=cur.parts[3].group;const x=reduce?-16:((t0*6)%48)-24;pod.position.x=x;
+   [[g1,-8],[g2,8]].forEach(([g,gx])=>{const tgt=Math.abs(x-gx)<11?11:0;g.position.y+=(tgt-g.position.y)*.12;});}
+  r.render(scene,cam);lr.render(scene,cam);}
+ size();addEventListener('resize',size);load(first);tick();}
+Viewer('heroStage','kit',0,true,true);Viewer('wsStage','kit',.6);
+</script>
+<script>
+{
+const fine=matchMedia('(pointer:fine)').matches,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 1 toggle squash */
+const gm=document.getElementById('gm');gm.addEventListener('click',()=>{gm.classList.remove('sq');void gm.offsetWidth;gm.classList.add('sq');});
+/* 4 pill glide */
+function glide(box){if(!box)return;box.classList.add('gl');let g=box.querySelector(':scope>.glide');if(!g){g=document.createElement('span');g.className='glide';box.prepend(g);}
+ const on=box.querySelector(':scope>.on');if(!on){g.style.width='0';return;}g.style.left=on.offsetLeft+'px';g.style.top=on.offsetTop+'px';g.style.width=on.offsetWidth+'px';g.style.height=on.offsetHeight+'px';}
+function glideAll(){glide(document.getElementById('lens'));glide(document.getElementById('tabs'));const st=document.querySelector('#caseWrap .steps');if(st){st.classList.add('y');glide(st);}document.querySelectorAll('.st-bar').forEach(glide);}
+const mo=new MutationObserver(()=>requestAnimationFrame(glideAll));
+['lens','tabs','caseWrap'].forEach(id=>mo.observe(document.getElementById(id),{subtree:true,attributes:true,attributeFilter:['class'],childList:true}));
+document.querySelectorAll('.st-bar').forEach(b=>mo.observe(b,{subtree:true,attributes:true,attributeFilter:['class']}));
+addEventListener('resize',glideAll);addEventListener('load',glideAll);document.fonts&&document.fonts.ready.then(glideAll);glideAll();
+/* 3 magnetic buttons */
+if(fine&&!still)addEventListener('pointermove',e=>{document.querySelectorAll('.mag').forEach(b=>{const r=b.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy);
+ b.style.transform=d<Math.max(r.width,r.height)*.9?`translate(${dx*.25}px,${dy*.3}px)`:'';});},{passive:true});
+/* 5 skeleton handoff: hide when the 3D canvas arrives */
+document.querySelectorAll('.stage').forEach(st=>{const sk=st.querySelector('.skel');if(!sk)return;
+ const done=()=>sk.classList.add('off');if(st.querySelector('canvas'))return done();
+ const o=new MutationObserver(()=>{if(st.querySelector('canvas')){setTimeout(done,250);o.disconnect();}});o.observe(st,{childList:true});
+ setTimeout(()=>{if(!st.querySelector('canvas'))sk.querySelector('p').textContent='3D MODELS NEED AN INTERNET CONNECTION';},9000);});
+/* 7 origin-aware menu */
+const mb=document.getElementById('mbtn'),mm=document.getElementById('mmenu');
+mb.addEventListener('click',()=>{const r=mb.getBoundingClientRect(),m=mm.getBoundingClientRect();mm.style.transformOrigin=`${r.left+r.width/2-m.left}px ${r.top+r.height/2-m.top}px`;const o=mm.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰';});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.remove('open');mb.textContent='☰';mb.setAttribute('aria-expanded',false);}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mm.classList.contains('open'))mb.click();});
+/* 8 search expand */
+const sx=document.getElementById('sx'),q=document.getElementById('sxq');
+sx.querySelector('button').addEventListener('click',()=>{sx.classList.toggle('open');if(sx.classList.contains('open'))q.focus();else{q.value='';q.dispatchEvent(new Event('input'));}});
+q.addEventListener('focus',()=>sx.classList.add('open'));
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('#sk .chip').forEach(c=>{const m=v&&c.textContent.toLowerCase().includes(v);c.classList.toggle('hit',!!m);c.classList.toggle('dim',!!v&&!m);});});
+q.addEventListener('keydown',e=>{if(e.key==='Escape'){q.value='';q.dispatchEvent(new Event('input'));sx.classList.remove('open');}});
+/* 9 velocity tilt */
+if(fine&&!still)document.querySelectorAll('.pillar,.pat,.xcard,.kpi').forEach(c=>{c.classList.add('tilt');let lx=null,lt=0,tm;
+ c.addEventListener('pointermove',e=>{const t=performance.now();if(lx!==null){const v=(e.clientX-lx)/Math.max(8,t-lt);const a=Math.max(-3,Math.min(3,v*4));c.style.transform=`perspective(700px) rotateY(${a}deg) rotateZ(${a*.15}deg)`;clearTimeout(tm);tm=setTimeout(()=>c.style.transform='',120);}lx=e.clientX;lt=t;});
+ c.addEventListener('pointerleave',()=>{lx=null;c.style.transform='';});});
+/* 2 hold to confirm (copy email) */
+const h=document.getElementById('hold'),lab=h.querySelector('.lab'),EM='prateeksharmaji007@gmail.com';let ht;
+const start=e=>{if(h.classList.contains('done'))return;h.classList.add('go');ht=setTimeout(async()=>{h.classList.remove('go');h.classList.add('done');try{await navigator.clipboard.writeText(EM);lab.textContent='Copied ✓ '+EM;}catch(_){lab.textContent=EM;}setTimeout(()=>{h.classList.remove('done');lab.textContent='Hold to copy my email';},4000);},900);};
+const stop=()=>{clearTimeout(ht);h.classList.remove('go');};
+h.addEventListener('pointerdown',start);['pointerup','pointerleave','pointercancel'].forEach(x=>h.addEventListener(x,stop));
+h.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();start();}});h.addEventListener('keyup',stop);
+}
+</script>
+</body></html>
